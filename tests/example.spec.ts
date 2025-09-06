@@ -34,7 +34,7 @@ test(`Test_${++TCno}Check all scripting options`,async()=>{
 //to verify each scripting options
 const browser = await chromium.launch({
     headless: false,
-    slowMo : 1000,
+    slowMo : 2000,
 })    
 
 const uiContext = await browser.newContext();
